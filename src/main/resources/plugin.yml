@@ -1,46 +1,28 @@
-name: SimpleGiveaway
-version: ${version}
-main: dev.simplegiveaway.SimpleGiveawayPlugin
-api-version: '26.2'
-description: A simple manual giveaway with a spinning wheel of player heads.
-softdepend: [floodgate, Geyser-Spigot]
+name: MiningHelmet
+version: '1.0'
+main: com.yourserver.mininghelmet.MiningHelmetPlugin
+api-version: '1.21'
+author: oSmexy
+description: Grants a custom Mining Helmet with permanent Haste and Night Vision while worn.
 
 commands:
-  giveaway:
-    description: Giveaway commands
-    usage: /giveaway <start|enter|withdraw|status|close|cancel|remove|reload|test|block|beam>
-  gstart:
-    description: Start a giveaway (optional prize text)
-    usage: /gstart [prize text]
-  genter:
-    description: Enter the current giveaway
-    usage: /genter
-  gwithdraw:
-    description: Leave the current giveaway
-    usage: /gwithdraw
-  gstatus:
-    description: Show the current giveaway
-    usage: /gstatus
-  gclose:
-    description: Close entries and spin the wheel
-    usage: /gclose
-  gcancel:
-    description: Cancel the current giveaway
-    usage: /gcancel
-  gremove:
-    description: Remove a player from the giveaway
-    usage: /gremove <player>
+  mininghelmet:
+    description: Gives a Mining Helmet
+    usage: /mininghelmet, /mininghelmet get, /mininghelmet give <player>
 
+# All nodes default to "op" so the plugin works immediately with zero setup.
+# Server owners can grant these to specific ranks via LuckPerms (or any
+# permissions plugin) later on to allow non-OP roles access without opping them.
 permissions:
-  giveaway.enter:
-    description: Enter, withdraw and check the giveaway
-    default: true
-  giveaway.host:
-    description: Start giveaways and control your own
+  mininghelmet.*:
+    description: Full access to all MiningHelmet commands
     default: op
-  giveaway.manage:
-    description: Control any giveaway (backup for the host)
+    children:
+      mininghelmet.get: true
+      mininghelmet.give: true
+  mininghelmet.get:
+    description: Allows getting a Mining Helmet for yourself
     default: op
-  giveaway.admin:
-    description: Reload the config, run the wheel test, pick the middle block
+  mininghelmet.give:
+    description: Allows giving a Mining Helmet to other players
     default: op
