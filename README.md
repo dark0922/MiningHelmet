@@ -4,7 +4,7 @@ A Paper plugin adding a custom Mining Helmet with permanent Haste II and Night V
 
 A custom Paper plugin that adds the **Mining Helmet** — a diamond helmet with permanent Haste II and Night Vision, on top of top-tier armor protection.
 
-**Author:** Minecraft User: oSmexy | GitHub: [@versaceapples](https://github.com/versaceapples)
+**Author:** Minecraft User: dark0922 | GitHub: [@versaceapples](https://github.com/dark0922)
 
 > **Usage:** This plugin is free to download and run on your server. The source code is provided for transparency only — copying, modifying, or redistributing it without permission is not allowed.
 
